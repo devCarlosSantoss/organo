@@ -1,0 +1,42 @@
+.formulario {
+  display: flex;
+  justify-content: center;
+  margin: 5rem 1rem;
+}
+
+.formulario form {
+  width: 100%;
+  max-width: 42rem;
+  background-color: var(--cor-fundo);
+  border-radius: var(--borda-raio);
+  padding: 2.25rem 4rem;
+  box-shadow: 0 8px 24px var(--cor-sombra);
+}
+
+.formulario h2 {
+  font-size: clamp(1.125rem, 4vw, 1.5rem);
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+  color: var(--cor-texto);
+}
+
+
+@media (max-width: 768px) {
+  .formulario {
+    margin: 2.5rem 1rem;
+  }
+
+  .formulario form {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .formulario h2 {
+    text-align: center;
+  }
+
+  .formulario button {
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.875rem 1.5rem;
+  }
+}

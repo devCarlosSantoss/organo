@@ -1,0 +1,31 @@
+.botao {
+  background-color: var(--cor-primaria);
+  border: none;
+  border-radius: 10px;
+  font-family: var(--fonte-principal);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--cor-branco);
+  padding: 1rem 2rem;
+  margin-top: 1rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.botao:hover {
+  background-color: #4b5ee7;
+}
+
+.botao:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .formulario button {
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.875rem 1.5rem;
+  }
+}

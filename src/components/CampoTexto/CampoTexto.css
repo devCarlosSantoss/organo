@@ -1,35 +1,48 @@
 .campo-texto {
-  margin: 24px 0;
+  margin: 1.5rem 0;
 }
 
 .campo-texto label {
   display: block;
-  margin-bottom: 8px;
-  font-size: 24px;
-  text-shadow: 10px 10px 30px rgba(0, 0, 0, 0.247);
-  font-weight: bold;
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--cor-texto);
 }
 
 .campo-texto input {
-  background-color: #fff;
-  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.103);
+  background-color: var(--cor-branco);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
   width: 100%;
-  border: none;
-  font-size: 24px;
-  padding: 24px;
-  box-sizing: border-box;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: var(--fonte-principal);
+  padding: 1.25rem 1.5rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.campo-texto input::placeholder {
+  color: #afafaf;
+}
+
+.campo-texto input:focus {
+  border-color: var(--cor-primaria);
+  box-shadow: 0 4px 16px rgba(98, 120, 247, 0.15);
 }
 
 @media (max-width: 768px) {
-    .campo-texto {
-        margin: 24px 10px;
-    }
+  .campo-texto {
+    margin: 1rem 0;
+  }
 
-    .campo-texto label {
-        font-size: 15px;
-    }
+  .campo-texto label {
+    font-size: 1rem;
+  }
 
-    .campo-texto input {
-        max-height: 50px;
-    }
+  .campo-texto input {
+    font-size: 0.9375rem;
+    padding: 0.875rem 1rem;
+  }
 }

@@ -1,11 +1,11 @@
 import Banner from "./components/Banner";
-import CampoTexto from "./components/CampoTexto";
+import Formulario from "./components/Formulario/Formulario";
 
 function App() {
   return (
     <>
       <Banner />
-      <CampoTexto label="Nome"></CampoTexto>
+      <Formulario/>
     </>
   );
 }

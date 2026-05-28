@@ -1,10 +1,27 @@
+:root {
+  --cor-primaria: #6278f7;
+  --cor-secundaria: #95ffd4;
+  --cor-fundo: #f2f2f2;
+  --cor-texto: #333333;
+  --cor-texto-secundario: #666666;
+  --cor-branco: #ffffff;
+  --cor-sombra: rgba(0, 0, 0, 0.08);
+  --cor-sombra-forte: rgba(0, 0, 0, 0.15);
+  --borda-raio: 20px;
+  --fonte-principal: 'Montserrat', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', 'Roboto', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   padding: 0;
-  box-sizing: border-box !important;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family: var(--fonte-principal);
+  color: var(--cor-texto);
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

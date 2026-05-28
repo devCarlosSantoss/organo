@@ -1,0 +1,22 @@
+.lista-suspensa label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--cor-texto);
+}
+
+.lista-suspensa select {
+  background-color: var(--cor-branco);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: var(--fonte-principal);
+  padding: 1.25rem 1.5rem;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
